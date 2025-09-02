@@ -1,0 +1,39 @@
+# FeelU AI - 开发环境依赖
+# 使用SQLite数据库，减少外部依赖
+
+# Web框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# 数据库
+sqlalchemy==2.0.23
+
+# 图像处理
+opencv-python==4.8.1.78
+mediapipe==0.10.7
+pillow==10.1.0
+numpy==1.24.3
+
+# 机器学习
+torch==2.1.1
+torchvision==0.16.1
+transformers==4.35.2
+openai-whisper==20231117
+
+# 音频处理
+pyaudio==0.2.13
+librosa==0.10.1
+soundfile==0.12.1
+
+# 工具库
+python-dotenv==1.0.0
+pydantic==2.5.0
+httpx==0.25.2
+schedule==1.2.0
+loguru==0.7.2
+
+# 开发工具
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
